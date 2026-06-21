@@ -1,0 +1,39 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: lightblue;
+}
+
+header {
+    background-color: rgb(125, 164, 178);
+    text-align: center;
+    padding: 15px;
+}
+
+.profil {
+    text-align: center;
+    margin: 20px;
+}
+
+.profil img {
+    width: 150px;
+    border-radius: 10px;
+}
+
+.proyek {
+    margin: 20px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid rgb(61, 68, 108);
+    padding: 10px;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: rgb(125, 164, 178);
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
